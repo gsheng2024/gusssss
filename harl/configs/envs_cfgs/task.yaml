@@ -1,0 +1,16 @@
+#map_name: ta
+taskname: Task_allocation
+
+#env_config
+#per_species_range: [10, 10]
+#species_range: [5, 5]
+#tasks_range: [30, 30]
+per_species_range: [2, 2]
+species_range: [2, 2]
+tasks_range: [5, 5]
+traits_dim: 5
+decision_dim: 10
+max_task_size: 2
+duration_scale: 5
+seed: 10 #解析成字符串了
+plot_figure: False
